@@ -6,9 +6,9 @@ const PORT = process.env.PORT || 3000;
 // Endpoint 1: raíz - mensaje de bienvenida con info del servidor
 app.get('/', (req, res) => {
   res.json({
-    mensaje: 'Backend actualizado mediante CI/CD',
+    mensaje: 'PRUEBA ORDINARIO',
     curso: 'Infraestructura y Cómputo en la Nube',
-    version: '2.0.0',
+    version: '3.0.0',
     plataforma: 'Amazon Web Services',
     despliegue: 'GitHub Actions y Amazon ECS',
     hora_servidor: new Date().toISOString()
